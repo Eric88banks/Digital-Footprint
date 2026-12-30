@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sugar Land swimmers save life of teammate</title>
+  <style>
+    :root {
+      --ink: #1d2025;
+      --blue: #0878b9;
+      --line: #dfe3e8;
+      --paper: #fff;
+      --wash: #edf1f4;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .page {
+      width: min(850px, calc(100% - 40px));
+      margin: 30px auto;
+      background: var(--paper);
+      box-shadow: 0 10px 35px rgba(24, 32, 42, .12);
+    }
+
+    .masthead {
+      min-height: 104px;
+      display: flex;
+      align-items: center;
+      padding: 22px 56px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      font-family: Impact, "Arial Black", sans-serif;
+      font-size: 56px;
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+
+    .brand span {
+      color: var(--blue);
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      margin-left: 1px;
+      border-radius: 50%;
+      background: var(--blue);
+      vertical-align: bottom;
+    }
+
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0 56px;
+      min-height: 52px;
+    }
+
+    .section {
+      color: var(--blue);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .actions a,
+    .actions button {
+      height: 34px;
+      border: 1px solid #ccd3da;
+      border-radius: 4px;
+      padding: 0 12px;
+      background: #fff;
+      color: var(--ink);
+      font: 700 12px Arial, Helvetica, sans-serif;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    article {
+      max-width: 738px;
+      margin: 0 auto;
+      padding: 20px 56px 70px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      max-width: 690px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 38px;
+      line-height: 1.08;
+      letter-spacing: -.7px;
+    }
+
+    .byline {
+      margin: 0 0 30px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .byline strong {
+      display: block;
+      text-transform: uppercase;
+      font-size: 13px;
+    }
+
+    .byline time {
+      color: #747d88;
+    }
+
+    .article-body {
+      columns: 2;
+      column-gap: 34px;
+      column-rule: 1px solid #edf0f3;
+      font-size: 18px;
+      line-height: 1.55;
+    }
+
+    .article-body p {
+      margin: 0 0 18px;
+    }
+
+    .article-body p:first-child::first-letter {
+      float: left;
+      margin: 7px 7px 0 0;
+      color: var(--blue);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 58px;
+      font-weight: 800;
+      line-height: .72;
+    }
+
+    .dateline {
+      margin-top: 8px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #747d88;
+      font-size: 13px;
+    }
+
+    .author {
+      margin: 18px 0 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 700px) {
+      .page { width: 100%; margin: 0; box-shadow: none; }
+      .masthead { min-height: 86px; padding: 18px 24px 14px; }
+      .brand { font-size: 46px; }
+      .toolbar { margin: 0 24px; }
+      article { padding: 16px 24px 50px; }
+      h1 { font-size: 31px; }
+      .article-body { columns: 1; font-size: 17px; }
+      .actions a { display: none; }
+    }
+
+    @media print {
+      @page { size: letter; margin: 12mm; }
+      body { background: #fff; }
+      .page { width: 100%; margin: 0; box-shadow: none; }
+      .toolbar { display: none; }
+      article { padding-top: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <div class="brand" aria-label="Chron">CHRON<span></span></div>
+    </header>
+
+    <nav class="toolbar" aria-label="Article actions">
+      <div class="section">Neighborhoods</div>
+      <div class="actions">
+        <a href="https://eric88banks.github.io/Digital-Footprint/Sugar%20Land%20swimmers%20save%20life%20of%20teammate%20-%207%3A11%3A06.pdf">View PDF</a>
+        <button type="button" onclick="window.print()">Print</button>
+      </div>
+    </nav>
+
+    <article>
+      <h1>Sugar Land swimmers save life of teammate</h1>
+      <p class="byline">
+        <strong>By Diane Tezeno</strong>
+        <time datetime="2006-07-11">July 11, 2006</time>
+      </p>
+
+      <div class="article-body">
+        <p>The 16-year-old Dulles High School student suffered a seizure and was found lying at the bottom of the pool during a recent practice at the Sugar Creek Country Club Pool.</p>
+
+        <p>Upon spotting McLarty, teammate Kirby Ellis alerted her coach, Carin Reeve. The coach, who is pregnant, dove in to rescue the convulsing McLarty, but his lungs and stomach were filled with water, making it difficult to bring him to the surface. Nathan Barron helped his coach lift his teammate from the bottom of the pool.</p>
+
+        <p>Once on the surface, teammates Cody Biedenbender, Kristine Bauman and Matthew and Michael Rosner administered the CPR and mouth-to-mouth resuscitation that saved McLarty.</p>
+
+        <p>Brandon's father received the call regarding his son while on a fishing expedition in the Gulf of Mexico, but lost cell phone service in the middle of the call.</p>
+
+        <p>McLarty said he was worried, but immediately prayed about the situation and gained a sense of peace. He learned later that his son had actually drowned, had no pulse and had stopped breathing after suffering a seizure. He credited the fast action and heroism of his son's teammates with enabling him to have his son "here for Father's Day this year."</p>
+
+        <p>After he was resuscitated, McLarty was transported by ambulance to an area hospital by the Sugar Land Fire Department. Despite his ordeal, the Sugar Land youth was released the following morning with no restrictions on his physical activities.</p>
+
+        <p>Last Wednesday at the Sugar Land City Council meeting, Brandon McLarty and his grateful parents watched as Mayor David Wallace issued a proclamation entitled "Act of Courage" to swim team members for saving McLarty's life.</p>
+
+        <p>Wallace shared his account of nearly drowning six years ago after being found at the bottom of a pool and going into cardiac arrest. Wallace credited fast action by a maintenance worker at the hotel where he was staying who knew CPR, along with the Phoenix Fire Department, with saving his life.</p>
+
+        <p>"I know what you've gone through and I know the feeling that you have for these valiant people that were there to help you in a very difficult time, to save your life and to be able to react and think very quickly on their feet, but you were in a difficult situation," said Wallace.</p>
+
+        <p>Wallace also thanked the Sugar Land Fire Department for the role it played in responding to the emergency.</p>
+
+        <div class="dateline">July 11, 2006</div>
+        <div class="author">Diane Tezeno</div>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
