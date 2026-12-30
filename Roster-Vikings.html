@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b51624'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='Arial' font-size='42' font-weight='900' fill='white'%3ED%3C/text%3E%3C/svg%3E">
+  <title>Fort Bend Dulles — 2006–07 Varsity Football Roster</title>
+  <style>
+    :root {
+      --ink: #20242a;
+      --muted: #68707d;
+      --line: #dde1e7;
+      --red: #b51624;
+      --red-dark: #7e0e18;
+      --paper: #fff;
+      --wash: #f3f4f6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--wash);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .page {
+      width: min(960px, calc(100% - 40px));
+      margin: 28px auto;
+      background: var(--paper);
+      box-shadow: 0 10px 35px rgba(27, 33, 43, .12);
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: 82px minmax(300px, 1fr) 210px;
+      align-items: center;
+      gap: 24px;
+      min-height: 150px;
+      padding: 26px 42px 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .logo {
+      width: 82px;
+      height: 82px;
+      display: grid;
+      place-items: center;
+      color: white;
+      background: var(--red);
+      border: 5px solid #17191d;
+      border-radius: 14px 18px 16px 20px;
+      box-shadow: inset 0 0 0 3px #fff;
+      font-family: Impact, "Arial Black", sans-serif;
+      font-size: 56px;
+      line-height: 1;
+      text-shadow: 3px 3px 0 rgba(0,0,0,.18);
+      transform: rotate(-2deg);
+    }
+
+    .school-name {
+      margin: 0 0 5px;
+      font-family: Impact, "Arial Black", sans-serif;
+      font-size: 34px;
+      line-height: 1;
+      letter-spacing: .2px;
+    }
+
+    .season {
+      margin: 0;
+      font-family: Impact, "Arial Black", sans-serif;
+      font-size: 21px;
+      line-height: 1.2;
+    }
+
+    .address {
+      padding-left: 22px;
+      border-left: 1px solid var(--line);
+      font-size: 16px;
+      line-height: 1.45;
+    }
+
+    .address strong {
+      display: block;
+      font-size: 18px;
+    }
+
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 42px;
+      background: #fafafa;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .toolbar-title {
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .search {
+      width: 260px;
+      height: 38px;
+      border: 1px solid #ccd2da;
+      border-radius: 6px;
+      padding: 0 12px;
+      font: 14px Arial, sans-serif;
+      color: var(--ink);
+      background: #fff;
+    }
+
+    .search:focus {
+      outline: 3px solid rgba(181, 22, 36, .12);
+      border-color: var(--red);
+    }
+
+    .roster {
+      padding: 18px 42px 26px;
+    }
+
+    .roster-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .roster-column { min-width: 0; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    th, td {
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      padding: 9px 8px;
+      white-space: nowrap;
+    }
+
+    th {
+      height: 38px;
+      padding-top: 7px;
+      font-size: 14px;
+      background: #f7f7f8;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid #bfc5ce;
+    }
+
+    td {
+      height: 41px;
+      font-size: 15px;
+    }
+
+    th:nth-child(1), td:nth-child(1) { width: 8%; }
+    th:nth-child(2), td:nth-child(2) { width: 38%; }
+    th:nth-child(3), td:nth-child(3) { width: 12%; }
+    th:nth-child(4), td:nth-child(4) { width: 10%; }
+    th:nth-child(5), td:nth-child(5) { width: 16%; }
+    th:nth-child(6), td:nth-child(6) { width: 16%; }
+
+    td:nth-child(2) { font-weight: 700; }
+    th:nth-child(n+3), td:nth-child(n+3) { text-align: center; }
+
+    tbody tr:hover { background: #faf5f5; }
+    tbody tr.hidden { display: none; }
+
+    .staff {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: 28px;
+    }
+
+    .staff table th:nth-child(1), .staff table td:nth-child(1) { width: 50%; }
+    .staff table th:nth-child(2), .staff table td:nth-child(2) { width: 50%; }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 20px 42px 0;
+      min-height: 54px;
+      border-top: 1px solid var(--line);
+      color: #747b84;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .no-results {
+      display: none;
+      margin: 20px 0;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      .page { width: 100%; margin: 0; box-shadow: none; }
+      .masthead {
+        grid-template-columns: 60px 1fr;
+        gap: 14px;
+        padding: 20px;
+      }
+      .logo { width: 60px; height: 60px; font-size: 42px; }
+      .school-name { font-size: 25px; }
+      .season { font-size: 17px; }
+      .address {
+        grid-column: 1 / -1;
+        padding: 10px 0 0;
+        border-left: 0;
+        border-top: 1px solid var(--line);
+      }
+      .toolbar { padding: 12px 20px; }
+      .search { width: min(220px, 55vw); }
+      .roster { padding: 14px 20px 20px; }
+      .roster-grid { grid-template-columns: 1fr; gap: 18px; }
+      .staff { grid-template-columns: 1fr; }
+      .footer { margin-inline: 20px; }
+    }
+
+    @media print {
+      @page { size: landscape; margin: 10mm; }
+      body { background: #fff; }
+      .page { width: 100%; margin: 0; box-shadow: none; }
+      .toolbar { display: none; }
+      .masthead { min-height: 110px; padding: 18px 28px 14px; }
+      .roster { padding: 12px 28px 20px; }
+      .footer { margin-inline: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <div class="logo" aria-label="Dulles Vikings">D</div>
+      <div>
+        <h1 class="school-name">Fort Bend Dulles</h1>
+        <p class="season">06–07 Varsity Football Roster</p>
+      </div>
+      <div class="address">
+        <strong>Address</strong>
+        550 Dulles Ave<br>
+        Sugar Land, TX 77478-3746
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <span class="toolbar-title">Varsity Roster</span>
+      <input class="search" id="search" type="search" placeholder="Search roster..." aria-label="Search roster">
+    </div>
+
+    <section class="roster">
+      <div class="roster-grid">
+        <div class="roster-column">
+          <table aria-label="Roster numbers 1 through 34">
+            <thead><tr><th>#</th><th>Name</th><th>Pos.</th><th>Gr.</th><th>Ht.</th><th>Wt.</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Andre McNeal</td><td>WR</td><td>Sr.</td><td>5'8"</td><td>155</td></tr>
+              <tr><td>2</td><td>Ugo Okpara</td><td>DB</td><td>Jr.</td><td>6'2"</td><td>185</td></tr>
+              <tr><td>3</td><td>Dusty Stratton</td><td>OLB</td><td>Sr.</td><td>5'11"</td><td>189</td></tr>
+              <tr><td>4</td><td>Palmer Johnson</td><td>WR</td><td>Sr.</td><td>5'8"</td><td>165</td></tr>
+              <tr><td>5</td><td>Charles Mouton</td><td>WR</td><td>So.</td><td>5'8"</td><td>175</td></tr>
+              <tr><td>7</td><td>Chad Froechtenicht</td><td>WR</td><td>Jr.</td><td>6'0"</td><td>170</td></tr>
+              <tr><td>8</td><td>Cotton Turner</td><td>QB</td><td>Sr.</td><td>6'2"</td><td>190</td></tr>
+              <tr><td>9</td><td>Justin Irick</td><td>DB</td><td>Jr.</td><td>5'10"</td><td>175</td></tr>
+              <tr><td>10</td><td>Troy Woolfolk</td><td>DB</td><td>Sr.</td><td>6'1"</td><td>185</td></tr>
+              <tr><td>11</td><td>Brandon Washington</td><td>DB</td><td>Sr.</td><td>5'8"</td><td>170</td></tr>
+              <tr><td>14</td><td>Jordan Zale</td><td>DB</td><td>Sr.</td><td>5'8"</td><td>155</td></tr>
+              <tr><td>15</td><td>Tucker Morrow</td><td>QB</td><td>Jr.</td><td>6'4"</td><td>210</td></tr>
+              <tr><td>19</td><td>Brandon Herron</td><td>DE</td><td>Jr.</td><td>6'2"</td><td>210</td></tr>
+              <tr><td>20</td><td>Joey Munoz</td><td>DB</td><td>Jr.</td><td>5'10"</td><td>180</td></tr>
+              <tr><td>21</td><td>Darryl Stonum</td><td>HB</td><td>Jr.</td><td>6'2"</td><td>180</td></tr>
+              <tr><td>22</td><td>Trey Parker</td><td>HB</td><td>Sr.</td><td>6'3"</td><td>195</td></tr>
+              <tr><td>24</td><td>Justin Reed</td><td>DB</td><td>Jr.</td><td>5'10"</td><td>170</td></tr>
+              <tr><td>25</td><td>John Patterson</td><td>DB</td><td>Sr.</td><td>5'10"</td><td>175</td></tr>
+              <tr><td>26</td><td>Jeremy Preite</td><td>DB</td><td>Sr.</td><td>6'1"</td><td>170</td></tr>
+              <tr><td>27</td><td>Josh Calhoun</td><td>WR</td><td>Sr.</td><td>6'0"</td><td>160</td></tr>
+              <tr><td>29</td><td>Todd Clairmont</td><td>K</td><td>Jr.</td><td>6'1"</td><td>165</td></tr>
+              <tr><td>30</td><td>Matt Bartula</td><td>OLB</td><td>Sr.</td><td>5'10"</td><td>165</td></tr>
+              <tr><td>31</td><td>Josh Irick</td><td>ILB</td><td>So.</td><td>5'10"</td><td>180</td></tr>
+              <tr><td>32</td><td>Alejandro Mora</td><td>RB</td><td>Sr.</td><td>5'9"</td><td>180</td></tr>
+              <tr><td>33</td><td>Ameer Omar</td><td>OLB</td><td>Sr.</td><td>5'10"</td><td>165</td></tr>
+              <tr><td>34</td><td>Lenardo Taylor</td><td>DE</td><td>Sr.</td><td>5'11"</td><td>185</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="roster-column">
+          <table aria-label="Roster numbers 35 through 81">
+            <thead><tr><th>#</th><th>Name</th><th>Pos.</th><th>Gr.</th><th>Ht.</th><th>Wt.</th></tr></thead>
+            <tbody>
+              <tr><td>35</td><td>Stephen McCormick</td><td>ILB</td><td>Sr.</td><td>6'0"</td><td>195</td></tr>
+              <tr><td>40</td><td>Joe Stepanski</td><td>OLB</td><td>Sr.</td><td>6'1"</td><td>180</td></tr>
+              <tr><td>41</td><td>Omar Khaled</td><td>DT</td><td>Sr.</td><td>6'2"</td><td>220</td></tr>
+              <tr><td>43</td><td>Zach Butler</td><td>MLB</td><td>Sr.</td><td>6'2"</td><td>210</td></tr>
+              <tr><td>44</td><td>Chad Talbot</td><td>MLB</td><td>Sr.</td><td>5'10"</td><td>195</td></tr>
+              <tr><td>45</td><td>Jonathon Thomas</td><td>RB</td><td>Sr.</td><td>5'11"</td><td>210</td></tr>
+              <tr><td>46</td><td>Brodie Hill</td><td>DE</td><td>Sr.</td><td>5'11"</td><td>215</td></tr>
+              <tr><td>48</td><td>Lance Mitchell</td><td>ILB</td><td>Jr.</td><td>5'10"</td><td>190</td></tr>
+              <tr><td>50</td><td>Blake Manderschied</td><td>OT</td><td>Sr.</td><td>5'10"</td><td>210</td></tr>
+              <tr><td>52</td><td>Joseph Adeloye</td><td>DE</td><td>Jr.</td><td>6'1"</td><td>225</td></tr>
+              <tr><td>55</td><td>Joel Van Note</td><td>C</td><td>Jr.</td><td>6'1"</td><td>220</td></tr>
+              <tr><td>60</td><td>Kevin Patton</td><td>T</td><td>Sr.</td><td>6'3"</td><td>225</td></tr>
+              <tr><td>61</td><td>Joey Stallings</td><td>G</td><td>Sr.</td><td>6'0"</td><td>230</td></tr>
+              <tr><td>62</td><td>Patrick Gaona</td><td>NG</td><td>Sr.</td><td>5'11"</td><td>190</td></tr>
+              <tr><td>63</td><td>Mike Garcia</td><td>NG</td><td>Jr.</td><td>6'0"</td><td>220</td></tr>
+              <tr><td>64</td><td>Dale Henry</td><td>DT</td><td>Sr.</td><td>5'7"</td><td>235</td></tr>
+              <tr><td>65</td><td>Carlos Almanza</td><td>OT</td><td>Sr.</td><td>5'10"</td><td>185</td></tr>
+              <tr><td>66</td><td>Michael Rosner</td><td>T</td><td>Jr.</td><td>6'1"</td><td>245</td></tr>
+              <tr><td>67</td><td>Brent Williams</td><td>DT</td><td>Sr.</td><td>5'11"</td><td>220</td></tr>
+              <tr><td>70</td><td>Cody Osborn</td><td>DE</td><td>Sr.</td><td>6'1"</td><td>190</td></tr>
+              <tr><td>72</td><td>Emanuel Escalon</td><td>DE</td><td>Sr.</td><td>6'0"</td><td>190</td></tr>
+              <tr><td>74</td><td>Curtis Williams</td><td>OT</td><td>Sr.</td><td>5'11"</td><td>245</td></tr>
+              <tr><td>76</td><td>Clayton Rowell</td><td>G</td><td>Jr.</td><td>6'3"</td><td>255</td></tr>
+              <tr><td>77</td><td>Reggie Williams</td><td>G</td><td>Jr.</td><td>6'3"</td><td>310</td></tr>
+              <tr><td>80</td><td>Grant Merritt</td><td>WR</td><td>Jr.</td><td>5'11"</td><td>170</td></tr>
+              <tr><td>81</td><td>Andrew Wilkins</td><td>WR</td><td>Jr.</td><td>6'2"</td><td>180</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="staff">
+        <table aria-label="Football staff">
+          <thead><tr><th>Staff</th><th>Position</th></tr></thead>
+          <tbody><tr><td>Shane Byrd</td><td>Head Coach</td></tr></tbody>
+        </table>
+      </div>
+      <div class="no-results" id="no-results">No players match your search.</div>
+    </section>
+
+    <footer class="footer">
+      <span>Fort Bend Dulles Vikings</span>
+      <span>Powered by</span>
+    </footer>
+  </main>
+
+  <script>
+    const search = document.getElementById('search');
+    const rows = [...document.querySelectorAll('.roster-grid tbody tr')];
+    const noResults = document.getElementById('no-results');
+
+    search.addEventListener('input', () => {
+      const query = search.value.trim().toLowerCase();
+      let visible = 0;
+      rows.forEach(row => {
+        const match = row.textContent.toLowerCase().includes(query);
+        row.classList.toggle('hidden', !match);
+        if (match) visible++;
+      });
+      noResults.style.display = visible === 0 ? 'block' : 'none';
+    });
+  </script>
+</body>
+</html>
