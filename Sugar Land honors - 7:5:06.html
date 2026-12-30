@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sugar Land honors lifesaving youth</title>
+  <style>
+    :root {
+      --ink: #1d2025;
+      --blue: #0878b9;
+      --line: #dfe3e8;
+      --paper: #fff;
+      --wash: #edf1f4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .page {
+      width: min(850px, calc(100% - 40px));
+      margin: 30px auto;
+      background: var(--paper);
+      box-shadow: 0 10px 35px rgba(24,32,42,.12);
+    }
+    .masthead {
+      min-height: 104px;
+      display: flex;
+      align-items: center;
+      padding: 22px 56px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      font-family: Impact, "Arial Black", sans-serif;
+      font-size: 56px;
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+    .brand span {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      margin-left: 1px;
+      border-radius: 50%;
+      background: var(--blue);
+      vertical-align: bottom;
+    }
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0 56px;
+      min-height: 52px;
+    }
+    .section {
+      color: var(--blue);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .actions { display: flex; gap: 8px; }
+    .actions a, .actions button {
+      height: 34px;
+      border: 1px solid #ccd3da;
+      border-radius: 4px;
+      padding: 0 12px;
+      background: #fff;
+      color: var(--ink);
+      font: 700 12px Arial, Helvetica, sans-serif;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+    }
+    article {
+      max-width: 738px;
+      margin: 0 auto;
+      padding: 20px 56px 70px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      max-width: 690px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 38px;
+      line-height: 1.08;
+      letter-spacing: -.7px;
+    }
+    .byline {
+      margin: 0 0 30px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    .byline strong {
+      display: block;
+      text-transform: uppercase;
+      font-size: 13px;
+    }
+    .byline time { color: #747d88; }
+    .article-body {
+      columns: 2;
+      column-gap: 34px;
+      column-rule: 1px solid #edf0f3;
+      font-size: 17px;
+      line-height: 1.55;
+    }
+    .article-body p { margin: 0 0 18px; }
+    .article-body p:first-child::first-letter {
+      float: left;
+      margin: 7px 7px 0 0;
+      color: var(--blue);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 58px;
+      font-weight: 800;
+      line-height: .72;
+    }
+    h2 {
+      break-before: column;
+      margin: 0 0 14px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 23px;
+      line-height: 1.15;
+    }
+    .dateline {
+      margin-top: 8px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #747d88;
+      font-size: 13px;
+    }
+    .author {
+      margin: 18px 0 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    @media (max-width: 700px) {
+      .page { width: 100%; margin: 0; box-shadow: none; }
+      .masthead { min-height: 86px; padding: 18px 24px 14px; }
+      .brand { font-size: 46px; }
+      .toolbar { margin: 0 24px; }
+      article { padding: 16px 24px 50px; }
+      h1 { font-size: 31px; }
+      .article-body { columns: 1; font-size: 17px; }
+      h2 { break-before: auto; }
+      .actions a { display: none; }
+    }
+    @media print {
+      @page { size: letter; margin: 12mm; }
+      body { background: #fff; }
+      .page { width: 100%; margin: 0; box-shadow: none; }
+      .toolbar { display: none; }
+      article { padding-top: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead"><div class="brand" aria-label="Chron">CHRON<span></span></div></header>
+    <nav class="toolbar" aria-label="Article actions">
+      <div class="section">News</div>
+      <div class="actions">
+        <a href="https://eric88banks.github.io/Digital-Footprint/Sugar%20Land%20honors%20-%207%3A5%3A06.pdf">View PDF</a>
+        <button type="button" onclick="window.print()">Print</button>
+      </div>
+    </nav>
+    <article>
+      <h1>Sugar Land honors lifesaving youth</h1>
+      <p class="byline">
+        <strong>By John Pape, Chronicle Correspondent</strong>
+        <time datetime="2006-07-05">July 5, 2006</time>
+      </p>
+      <div class="article-body">
+        <p>Emotions ran high at the start of Wednesday's Sugar Land City Council meeting as Mayor David Wallace and Fire Chief Dannie Smith recognized seven people for saving the life of their fellow swim team member.</p>
+
+        <p>Nathan Barron, Kristine Bauman, Cody Biedenbender, Kirby Ellis, Carin Reeves, Matthew Rosner and Michael Rosner all received proclamations of heroism from the city for saving the life of Brandon McLarty. Reeves is coach of the Sugar Creek Gators Swim Team. The other honorees belong to the team.</p>
+
+        <p>On June 15, McLarty suffered a seizure and sank, unconscious, to the bottom of the Sugar Creek swimming pool. The seven other team members took immediate action to rescue McLarty from the pool and began resuscitation efforts.</p>
+
+        <p>Members of the Sugar Land Fire Department Ladder Co. No. 2 arrived shortly thereafter, took over medical treatment, and transported McLarty to a nearby hospital. He was released the next day and joined Wallace and Smith in recognizing his rescuers at the meeting.</p>
+
+        <p>"Today we honor some youth in our community who saved the life of a friend," Smith told the council. "We're particularly proud of these young people because the Sugar Land Fire Department is in the business of saving lives, and when our crew arrived on the scene, they found this young man being tended to by his friends."</p>
+
+        <p>Wallace was particularly emotional during the presentation, his voice breaking at times as he recalled his own rescue from drowning in 2000.</p>
+
+        <p>"Six years ago this month, I was found at the bottom of a swimming pool," Wallace explained.</p>
+
+        <p>Bystanders rescued and revived him by using cardiopulmonary resuscitation.</p>
+
+        <p>"Just as those people saved my life, these young people saved the life of Brandon McLarty," Wallace said.</p>
+
+        <p>The crew of Ladder Co. No. 2 honored the young lifesavers. They included acting Lt. Trent Herrad, driver Darrell Burleson, and firefighters Chad Treybig and Ronald Haggeberger.</p>
+
+        <h2>PUC case</h2>
+
+        <p>In other action, council members unanimously approved a resolution to intervene in a Public Utility Commission rate case involving CenterPoint Energy. The PUC initiated the case in which CenterPoint is alleged to have "over earned" revenues from customers.</p>
+
+        <p>Joe Esch, the city's executive director of business and intergovernmental relations, said that CenterPoint had initially approached the city to ask for Sugar Land's support for a settlement. In turn, the energy utility offered incentives, but with the contingency that the city also agree to a 30-year franchise extension.</p>
+
+        <p>"We would be put in the position of extending our franchise agreement and supporting CenterPoint's case to the PUC, but in return the benefit to the city was undetermined and the ramifications unknown," Esch told the council.</p>
+
+        <p>Councilman Russell Jones agreed that CenterPoint's offer held little value for the city.</p>
+
+        <p>"The proposal was one that would be silly for us to accept," Jones said.</p>
+
+        <p>Councilman Michael Schiff echoed Jones' assessment and recommended that his fellow council members support the resolution.</p>
+
+        <p>"I don't think we really have a good alternative other than to proceed with this resolution," Schiff said.</p>
+
+        <p>The resolution called for the city to intervene in the case before the PUC, authorized the city to join the Gulf Coast Coalition of Cities to Protect Municipal Ratepayer Interests and to hire necessary attorneys and consultants, and required reimbursement of the cities' ratemaking costs from CenterPoint.</p>
+
+        <p>City officials said that if the rate settlement offer proposed to the PUC was not approved, then any savings from rate reduction would not impact Sugar Land customers unless the city had intervened.</p>
+
+        <div class="dateline">July 5, 2006</div>
+        <div class="author">John Pape</div>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
